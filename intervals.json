@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:05:28.648153",
+  "generated_at": "2026-11-29T23:08:36.931413",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -216,8 +216,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T19:41:29.266790+00:00",
-          "next_refresh_at": "2026-11-29T19:41:29.266790+00:00"
+          "sampled_at": "2026-11-29T23:08:37.569044+00:00",
+          "next_refresh_at": "2026-11-30T23:08:37.569044+00:00"
         }
       }
     },
@@ -683,8 +683,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T19:41:29.266790+00:00",
-          "next_refresh_at": "2026-11-29T19:41:29.266790+00:00"
+          "sampled_at": "2026-11-29T23:08:37.569044+00:00",
+          "next_refresh_at": "2026-11-30T23:08:37.569044+00:00"
         }
       }
     },
@@ -822,8 +822,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T19:41:29.266790+00:00",
-          "next_refresh_at": "2026-11-29T19:41:29.266790+00:00"
+          "sampled_at": "2026-11-29T23:08:37.569044+00:00",
+          "next_refresh_at": "2026-11-30T23:08:37.569044+00:00"
         }
       }
     },
@@ -1285,8 +1285,8 @@
           "event_key": "0bd555a4fab5279c0f4afa0745a5e770afe0e26222c48ac3af96db20731cf670",
           "plan_key": "4f0dae4ea77e8f43026f5d1b6a92d147de6e67d1590cc163460f3d5f95b089b0",
           "plan_key_version": 2,
-          "sampled_at": "2026-11-28T19:41:29.266790+00:00",
-          "next_refresh_at": "2026-11-29T19:41:29.266790+00:00"
+          "sampled_at": "2026-11-29T23:08:37.569044+00:00",
+          "next_refresh_at": "2026-11-30T23:08:37.569044+00:00"
         }
       }
     },
@@ -1474,12 +1474,12 @@
         "source_icu_sync_date": "2026-11-28T16:16:49.253+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-11-28T19:41:27.674542",
-        "last_attempt": "2026-11-29T17:05:28.648153",
+        "last_attempt": "2026-11-29T23:08:36.931413",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-11-29T17:10:28.648153"
+        "next_retry_at": "2026-11-29T23:13:36.931413"
       }
     }
   }
