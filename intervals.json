@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:10:21.838699",
+  "generated_at": "2026-12-04T04:19:07.340196",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -257,8 +257,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-03T03:10:21.846620+00:00",
-          "next_refresh_at": "2026-12-04T03:10:21.846620+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -336,8 +336,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-02T03:37:53.349778+00:00",
-          "next_refresh_at": "2026-12-03T03:37:53.349778+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -396,8 +396,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-03T03:10:21.846620+00:00",
-          "next_refresh_at": "2026-12-04T03:10:21.846620+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -546,8 +546,8 @@
           "event_key": "15da5d2d1e9bdccf165e4eea13f317718f57fb4970dca75c0229df0fa7cf3e18",
           "plan_key": "e6ab9c394e32f5b87e84f0f2bd16949e5c251053029cf29cc28cd8c6d091786c",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-02T03:37:53.349778+00:00",
-          "next_refresh_at": "2026-12-03T03:37:53.349778+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -696,8 +696,8 @@
           "event_key": "04734dab2f7b81f10eca8da9fc8356ec9cc80c8ba7242b392c9cdebc9f915d7c",
           "plan_key": "9bc368aaa75c0581c3352e14e5c978ed809ecfbc2f19a75c94c30c4264f59fb6",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-03T03:10:21.846620+00:00",
-          "next_refresh_at": "2026-12-04T03:10:21.846620+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -756,8 +756,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-03T03:10:21.846620+00:00",
-          "next_refresh_at": "2026-12-04T03:10:21.846620+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -859,8 +859,8 @@
           "event_key": "0bd555a4fab5279c0f4afa0745a5e770afe0e26222c48ac3af96db20731cf670",
           "plan_key": "4f0dae4ea77e8f43026f5d1b6a92d147de6e67d1590cc163460f3d5f95b089b0",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-03T03:10:21.846620+00:00",
-          "next_refresh_at": "2026-12-04T03:10:21.846620+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     },
@@ -919,8 +919,87 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-03T03:10:21.846620+00:00",
-          "next_refresh_at": "2026-12-04T03:10:21.846620+00:00"
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i217748293",
+      "date": "2026-12-03",
+      "start_datetime": "2026-12-03T12:06:57",
+      "type": "Run",
+      "name": "Genas Course \u00e0 pied",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1755,
+          "moving_secs": 1741,
+          "start_secs": 0,
+          "end_secs": 1755,
+          "avg_power": 232,
+          "max_power": 354,
+          "avg_hr": 134,
+          "max_hr": 154,
+          "min_hr": 71,
+          "avg_cadence": 79.29489,
+          "zone": 1,
+          "w_bal_start": 26160,
+          "w_bal_end": 26158,
+          "training_load": 27.116507
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            584,
+            258.1,
+            150.7,
+            131.8,
+            84.6,
+            100.0,
+            100.0,
+            100.0,
+            0.68
+          ],
+          [
+            584,
+            1169,
+            260.2,
+            152.2,
+            143.1,
+            82.7,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            1169,
+            1754,
+            178.8,
+            102.4,
+            128.0,
+            70.4,
+            97.95,
+            97.95,
+            97.95,
+            2.79
+          ]
+        ],
+        "cache": {
+          "activity_key": "b4a50f9ae8aa6c4f4b55d8c8bb952975a49644428e86d7f9dfde0fce02e524f7",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-04T04:19:08.415420+00:00",
+          "next_refresh_at": "2026-12-05T04:19:08.415420+00:00"
         }
       }
     }
@@ -1017,6 +1096,25 @@
         "last_attempt": "2026-12-02T03:37:52.867075",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i217748293": {
+      "date": "2026-12-03",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-04T04:19:07.340196",
+        "last_attempt": "2026-12-04T04:19:07.340196",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-03T11:38:11.426+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-04T04:19:07.340196",
+        "last_attempt": "2026-12-04T04:19:07.340196",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-04T04:24:07.340196"
       }
     }
   }
