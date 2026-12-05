@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:28:43.875991",
+  "generated_at": "2026-12-05T20:49:35.593441",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -850,6 +850,109 @@
           "next_refresh_at": "2026-12-05T21:53:12.733654+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i218728526",
+      "date": "2026-12-05",
+      "start_datetime": "2026-12-05T16:53:13",
+      "type": "VirtualRide",
+      "name": "Z2 ERG 60 min",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3610,
+          "moving_secs": 3610,
+          "start_secs": 0,
+          "end_secs": 3610,
+          "avg_power": 110,
+          "max_power": 210,
+          "avg_hr": 129,
+          "max_hr": 151,
+          "min_hr": 86,
+          "avg_cadence": 86.54515,
+          "zone": 1,
+          "w_bal_start": 15960,
+          "w_bal_end": 15959,
+          "training_load": 34.3605
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "unknown",
+        "plan": {
+          "event_id": "164133278",
+          "updated": "2026-12-04T08:08:54.457+00:00",
+          "name": "Z2 ERG 60 min",
+          "duration_s": 3600,
+          "duration_source": "moving_time"
+        },
+        "steps": [
+          {
+            "supported": false,
+            "duration_s": 600
+          },
+          {
+            "duration_s": 2400,
+            "target_w": 135
+          },
+          {
+            "supported": false,
+            "duration_s": 600
+          }
+        ],
+        "thirds": [
+          [
+            0,
+            1203,
+            96.2,
+            115.7,
+            113.8,
+            85.1,
+            100.0,
+            100.0,
+            100.0,
+            0.33
+          ],
+          [
+            1203,
+            2406,
+            130.7,
+            157.2,
+            139.2,
+            88.7,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            2406,
+            3609,
+            103.4,
+            124.4,
+            137.0,
+            85.9,
+            100.0,
+            100.0,
+            100.0,
+            1.58
+          ]
+        ],
+        "issues": [
+          "unsupported_steps"
+        ],
+        "cache": {
+          "activity_key": "37bb38602ddf75d74e22aaf0171f16a55777032531f549056d1f584de0ac4787",
+          "event_key": "60bcf6cdd525e67a9a4493a92a0a55aafd4c0d24f71c61d49bae93abd5b81a87",
+          "plan_key": "9bc368aaa75c0581c3352e14e5c978ed809ecfbc2f19a75c94c30c4264f59fb6",
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-05T20:49:37.745776+00:00",
+          "next_refresh_at": "2026-12-06T20:49:37.745776+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -939,12 +1042,12 @@
         "source_icu_sync_date": "2026-12-03T11:38:11.426+00:00"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-04T04:19:07.340196",
-        "last_attempt": "2026-12-05T12:28:43.875991",
+        "last_attempt": "2026-12-05T20:49:35.593441",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-05T12:33:43.875991"
+        "next_retry_at": "2026-12-05T20:54:35.593441"
       }
     },
     "i218308392": {
@@ -959,12 +1062,32 @@
         "source_icu_sync_date": "2026-12-04T17:41:07.793+00:00"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-04T21:53:11.096099",
-        "last_attempt": "2026-12-05T12:28:43.875991",
+        "last_attempt": "2026-12-05T20:49:35.593441",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-05T12:33:43.875991"
+        "next_retry_at": "2026-12-05T20:54:35.593441"
+      }
+    },
+    "i218728526": {
+      "date": "2026-12-05",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-05T20:49:35.593441",
+        "last_attempt": "2026-12-05T20:49:35.593441",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-05T16:53:25.217+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-05T20:49:35.593441",
+        "last_attempt": "2026-12-05T20:49:35.593441",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-05T20:54:35.593441"
       }
     }
   }
