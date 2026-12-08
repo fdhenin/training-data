@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:37:00.390465",
+  "generated_at": "2026-12-08T20:53:49.272596",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -557,8 +557,8 @@
           "event_key": "307ffd83212e5c9baad2dc68af4a9e731879a690495ea87cff8675622c20b06b",
           "plan_key": "9bc368aaa75c0581c3352e14e5c978ed809ecfbc2f19a75c94c30c4264f59fb6",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-07T09:51:31.833599+00:00",
-          "next_refresh_at": "2026-12-08T09:51:31.833599+00:00"
+          "sampled_at": "2026-12-08T20:53:51.006054+00:00",
+          "next_refresh_at": "2026-12-09T20:53:51.006054+00:00"
         }
       }
     },
@@ -1056,12 +1056,11 @@
         "source_icu_sync_date": "2026-12-05T16:53:25.217+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-12-05T20:49:35.593441",
-        "last_attempt": "2026-12-08T08:37:00.390465",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-08T09:07:00.390465"
+        "last_attempt": "2026-12-08T20:53:49.272596",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i219125642": {
@@ -1076,12 +1075,12 @@
         "source_icu_sync_date": "2026-12-06T16:32:30.405+00:00"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-06T18:49:35.650686",
-        "last_attempt": "2026-12-08T08:37:00.390465",
+        "last_attempt": "2026-12-08T20:53:49.272596",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-08T08:42:00.390465"
+        "next_retry_at": "2026-12-08T20:58:49.272596"
       }
     },
     "i219115185": {
@@ -1095,12 +1094,12 @@
         "source_icu_sync_date": "2026-12-06T16:09:35.492+00:00"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-06T18:49:35.650686",
-        "last_attempt": "2026-12-08T08:37:00.390465",
+        "last_attempt": "2026-12-08T20:53:49.272596",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-08T08:42:00.390465"
+        "next_retry_at": "2026-12-08T20:58:49.272596"
       }
     }
   }
