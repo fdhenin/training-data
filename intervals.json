@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:51:54.589264",
+  "generated_at": "2026-12-14T05:28:21.233223",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -7,66 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i216167384",
-      "date": "2026-11-29",
-      "start_datetime": "2026-11-29T17:07:18",
-      "type": "WeightTraining",
-      "name": "Musculation",
-      "interval_summary": null,
-      "intervals": [],
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            765,
-            null,
-            null,
-            94.2,
-            null,
-            0.0,
-            100.0,
-            0.0,
-            null
-          ],
-          [
-            765,
-            1530,
-            null,
-            null,
-            85.2,
-            null,
-            0.0,
-            100.0,
-            0.0,
-            null
-          ],
-          [
-            1530,
-            2295,
-            null,
-            null,
-            86.8,
-            null,
-            0.0,
-            100.0,
-            0.0,
-            null
-          ]
-        ],
-        "cache": {
-          "activity_key": "4a924ce5b11eeb185edbfbef2f3f58c9ce2820918c43d6d89022ac1d8d977974",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i217748293",
       "date": "2026-12-03",
@@ -141,8 +81,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
         }
       }
     },
@@ -244,8 +184,8 @@
           "event_key": "307ffd83212e5c9baad2dc68af4a9e731879a690495ea87cff8675622c20b06b",
           "plan_key": "9bc368aaa75c0581c3352e14e5c978ed809ecfbc2f19a75c94c30c4264f59fb6",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
         }
       }
     },
@@ -450,8 +390,8 @@
           "event_key": "a2f7459b8951b37fa86e26cb908af2836a1a09a717b95ce6e18049cd6a1588e8",
           "plan_key": "bcaae5520b9f5c21dfeeef6db2697321eaa8f8d2ba3efb6eee00a1021890a7fc",
           "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
         }
       }
     },
@@ -529,8 +469,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
         }
       }
     },
@@ -589,8 +529,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
         }
       }
     },
@@ -649,8 +589,8 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-13T01:17:57.066937+00:00",
-          "next_refresh_at": "2026-12-14T01:17:57.066937+00:00"
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
         }
       }
     },
@@ -1058,6 +998,243 @@
           "next_refresh_at": "2026-12-14T14:51:54.603131+00:00"
         }
       }
+    },
+    {
+      "activity_id": "i222234389",
+      "date": "2026-12-13",
+      "start_datetime": "2026-12-13T17:49:20",
+      "type": "VirtualRide",
+      "name": "Zwift - Croissant in France",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1388,
+          "moving_secs": 1388,
+          "start_secs": 0,
+          "end_secs": 1388,
+          "avg_power": 140,
+          "max_power": 343,
+          "avg_hr": 138,
+          "max_hr": 159,
+          "min_hr": 117,
+          "avg_cadence": 92.6477,
+          "zone": 2,
+          "w_bal_start": 15960,
+          "w_bal_end": 14643,
+          "training_load": 19.825033
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            462,
+            121.3,
+            56.0,
+            129.8,
+            91.3,
+            100.0,
+            100.0,
+            100.0,
+            0.22
+          ],
+          [
+            462,
+            924,
+            141.3,
+            65.3,
+            136.7,
+            90.0,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            924,
+            1387,
+            160.1,
+            74.1,
+            148.2,
+            96.9,
+            100.0,
+            100.0,
+            100.0,
+            1.51
+          ]
+        ],
+        "cache": {
+          "activity_key": "a7d920310796a2569820a14ef7ebf0b083aa9c0bc0f9ecda2adf27c344de865a",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i222220232",
+      "date": "2026-12-13",
+      "start_datetime": "2026-12-13T17:32:21",
+      "type": "VirtualRide",
+      "name": "Zwift - The Epiloch in Scotland",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 993,
+          "moving_secs": 993,
+          "start_secs": 0,
+          "end_secs": 993,
+          "avg_power": 130,
+          "max_power": 268,
+          "avg_hr": 129,
+          "max_hr": 140,
+          "min_hr": 113,
+          "avg_cadence": 86.93353,
+          "zone": 2,
+          "w_bal_start": 15960,
+          "w_bal_end": 15907,
+          "training_load": 12.139949
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            330,
+            126.3,
+            41.7,
+            126.2,
+            90.1,
+            100.0,
+            100.0,
+            100.0,
+            0.3
+          ],
+          [
+            330,
+            661,
+            131.5,
+            43.5,
+            129.9,
+            86.1,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            661,
+            992,
+            132.7,
+            43.9,
+            132.7,
+            84.7,
+            100.0,
+            100.0,
+            100.0,
+            2.11
+          ]
+        ],
+        "cache": {
+          "activity_key": "782d2dc5fdb78d5c830acc719f64b3b3a16ae073280ecbacd809003b772cc945",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i222208558",
+      "date": "2026-12-13",
+      "start_datetime": "2026-12-13T17:13:31",
+      "type": "VirtualRide",
+      "name": "Zwift - Grand Central Circuit in New York",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1109,
+          "moving_secs": 1109,
+          "start_secs": 0,
+          "end_secs": 1109,
+          "avg_power": 129,
+          "max_power": 290,
+          "avg_hr": 118,
+          "max_hr": 135,
+          "min_hr": 82,
+          "avg_cadence": 83.817856,
+          "zone": 2,
+          "w_bal_start": 15960,
+          "w_bal_end": 15738,
+          "training_load": 14.780803
+        }
+      ],
+      "zone_basis": "power",
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            369,
+            110.8,
+            40.9,
+            105.7,
+            79.2,
+            100.0,
+            100.0,
+            100.0,
+            0.27
+          ],
+          [
+            369,
+            738,
+            148.0,
+            54.6,
+            125.3,
+            83.7,
+            100.0,
+            100.0,
+            100.0,
+            0.0
+          ],
+          [
+            738,
+            1108,
+            129.5,
+            47.9,
+            124.8,
+            88.7,
+            100.0,
+            100.0,
+            100.0,
+            2.16
+          ]
+        ],
+        "cache": {
+          "activity_key": "1557208e30926b4ebf47a6d47f311a7516a57e6ab09009e0cf6f3e19bab105eb",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-14T05:28:24.294607+00:00",
+          "next_refresh_at": "2026-12-15T05:28:24.294607+00:00"
+        }
+      }
     }
   ],
   "fetch_state": {
@@ -1170,6 +1347,63 @@
         "last_attempt": "2026-12-13T01:17:56.498716",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i222234389": {
+      "date": "2026-12-13",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-14T05:28:21.233223",
+        "last_attempt": "2026-12-14T05:28:21.233223",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-13T17:12:42.391+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-14T05:28:21.233223",
+        "last_attempt": "2026-12-14T05:28:21.233223",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-14T05:33:21.233223"
+      }
+    },
+    "i222220232": {
+      "date": "2026-12-13",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-14T05:28:21.233223",
+        "last_attempt": "2026-12-14T05:28:21.233223",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-13T16:48:56.289+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-14T05:28:21.233223",
+        "last_attempt": "2026-12-14T05:28:21.233223",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-14T05:33:21.233223"
+      }
+    },
+    "i222208558": {
+      "date": "2026-12-13",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-14T05:28:21.233223",
+        "last_attempt": "2026-12-14T05:28:21.233223",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-13T16:31:58.658+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-14T05:28:21.233223",
+        "last_attempt": "2026-12-14T05:28:21.233223",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-14T05:33:21.233223"
       }
     }
   }
