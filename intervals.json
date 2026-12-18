@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:41:15.661519",
+  "generated_at": "2026-12-18T01:48:21.678092",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -7,85 +7,6 @@
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i217748293",
-      "date": "2026-12-03",
-      "start_datetime": "2026-12-03T12:06:57",
-      "type": "Run",
-      "name": "Genas Course \u00e0 pied",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1755,
-          "moving_secs": 1741,
-          "start_secs": 0,
-          "end_secs": 1755,
-          "avg_power": 232,
-          "max_power": 354,
-          "avg_hr": 134,
-          "max_hr": 154,
-          "min_hr": 71,
-          "avg_cadence": 79.29489,
-          "zone": 1,
-          "w_bal_start": 26160,
-          "w_bal_end": 26158,
-          "training_load": 27.116507
-        }
-      ],
-      "zone_basis": "power",
-      "session_structure": {
-        "version": 6,
-        "method": "fixed_elapsed_thirds",
-        "status": "no_plan",
-        "thirds": [
-          [
-            0,
-            584,
-            258.1,
-            150.7,
-            131.8,
-            84.6,
-            100.0,
-            100.0,
-            100.0,
-            0.68
-          ],
-          [
-            584,
-            1169,
-            260.2,
-            152.2,
-            143.1,
-            82.7,
-            100.0,
-            100.0,
-            100.0,
-            0.0
-          ],
-          [
-            1169,
-            1754,
-            178.8,
-            102.4,
-            128.0,
-            70.4,
-            97.95,
-            97.95,
-            97.95,
-            2.79
-          ]
-        ],
-        "cache": {
-          "activity_key": "b4a50f9ae8aa6c4f4b55d8c8bb952975a49644428e86d7f9dfde0fce02e524f7",
-          "event_key": null,
-          "plan_key": null,
-          "plan_key_version": 2,
-          "sampled_at": "2026-12-17T18:51:59.814034+00:00",
-          "next_refresh_at": "2026-12-18T18:51:59.814034+00:00"
-        }
-      }
-    },
     {
       "activity_id": "i218308392",
       "date": "2026-12-04",
@@ -1445,24 +1366,6 @@
     }
   ],
   "fetch_state": {
-    "i217748293": {
-      "date": "2026-12-03",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-04T04:19:07.340196",
-        "last_attempt": "2026-12-04T04:19:07.340196",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-03T11:38:11.426+00:00"
-      },
-      "streams": {
-        "attempts": 9,
-        "first_seen": "2026-12-04T04:19:07.340196",
-        "last_attempt": "2026-12-06T18:49:35.650686",
-        "status": "tombstone",
-        "reason": "retry_expired"
-      }
-    },
     "i218308392": {
       "date": "2026-12-04",
       "paired_planned": true,
@@ -1621,12 +1524,12 @@
         "source_icu_sync_date": "2026-12-15T12:01:54.986+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-12-15T16:51:05.220964",
-        "last_attempt": "2026-12-17T22:41:15.661519",
+        "last_attempt": "2026-12-18T01:48:21.678092",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-17T23:11:15.661519"
+        "next_retry_at": "2026-12-18T02:18:21.678092"
       }
     },
     "i223010854": {
@@ -1640,12 +1543,12 @@
         "source_icu_sync_date": "2026-12-15T11:40:19.183+00:00"
       },
       "streams": {
-        "attempts": 8,
+        "attempts": 9,
         "first_seen": "2026-12-15T16:51:05.220964",
-        "last_attempt": "2026-12-17T22:41:15.661519",
+        "last_attempt": "2026-12-18T01:48:21.678092",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-17T23:11:15.661519"
+        "next_retry_at": "2026-12-18T02:18:21.678092"
       }
     }
   }
