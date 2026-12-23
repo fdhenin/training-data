@@ -5,7 +5,7 @@ for Section 11 coaching.
 
 ![Sync Status](https://github.com/fdhenin/training-data/actions/workflows/auto-sync.yml/badge.svg)
 
-**Last successful sync:** 2026-12-23 01:14:25 UTC
+**Last successful sync:** 2026-12-23 07:21:30 UTC
 
 ## Sync Now
 
