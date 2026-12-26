@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:31:28.921866+00:00",
+  "generated_at": "2026-12-26T13:45:28.820987+00:00",
   "schema_version": 1,
   "version": "3.175",
   "script_hash": "87c3771fe680",
@@ -8,7 +8,7 @@
   "refresh": {
     "status": "ok",
     "consistency": "consistent",
-    "last_success_at": "2026-12-26T06:31:28.921866+00:00",
+    "last_success_at": "2026-12-26T13:45:28.820987+00:00",
     "last_content_change_at": "2026-12-19T14:00:55.956775+00:00",
     "refresh_interval_secs": 21600
   },
@@ -3968,9 +3968,9 @@
     }
   ],
   "fetch_state": {
-    "last_attempt_at": "2026-12-26T06:31:28.921866+00:00",
+    "last_attempt_at": "2026-12-26T13:45:28.820987+00:00",
     "consecutive_failures": 0,
-    "next_attempt_after": "2026-12-26T12:31:28.921866+00:00",
+    "next_attempt_after": "2026-12-26T19:45:28.820987+00:00",
     "last_error": null,
     "content_digest": "sha256:1d44d655b1b18a90b8527687fdeb99ff1c54b68c70f242eaca1208e1799d3784",
     "endpoint_mismatch_count": 0,
