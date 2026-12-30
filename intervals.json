@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:55:58.869817",
+  "generated_at": "2026-12-30T20:26:31.620464",
   "interval_data_note": "recent_activities[].interval_data: plan_match is timeline matching only; compliance summarizes intervals.json session_structure power/time evidence (only that plan-aware source judges completion, per-bout counts and >=95% progression, subject to its context/availability gates); icu_detected is descriptive Intervals.icu interval_summary, not plan-aware. If sources disagree, report both; session_structure judges. Never use device/app lap averages, whole-session average/NP or a set mean as rep power or compliance counts. See SECTION_11.md#which-interval-data-to-use.",
   "schema_version": 2,
   "version": "3.175",
@@ -633,8 +633,68 @@
           "event_key": null,
           "plan_key": null,
           "plan_key_version": 2,
-          "sampled_at": "2026-12-29T15:47:49.210203+00:00",
-          "next_refresh_at": "2026-12-30T15:47:49.210203+00:00"
+          "sampled_at": "2026-12-30T20:26:32.147191+00:00",
+          "next_refresh_at": "2026-12-31T20:26:32.147191+00:00"
+        }
+      }
+    },
+    {
+      "activity_id": "i230070915",
+      "date": "2026-12-30",
+      "start_datetime": "2026-12-30T18:07:24",
+      "type": "WeightTraining",
+      "name": "Musculation",
+      "interval_summary": null,
+      "intervals": [],
+      "session_structure": {
+        "version": 6,
+        "method": "fixed_elapsed_thirds",
+        "status": "no_plan",
+        "thirds": [
+          [
+            0,
+            1076,
+            null,
+            null,
+            78.6,
+            null,
+            0.0,
+            100.0,
+            0.0,
+            null
+          ],
+          [
+            1076,
+            2152,
+            null,
+            null,
+            78.3,
+            null,
+            0.0,
+            100.0,
+            0.0,
+            null
+          ],
+          [
+            2152,
+            3229,
+            null,
+            null,
+            81.5,
+            null,
+            0.0,
+            100.0,
+            0.0,
+            null
+          ]
+        ],
+        "cache": {
+          "activity_key": "bd70a85e2384c2786f3531216301517e827877dafdc18ebedb254b314a3b617e",
+          "event_key": null,
+          "plan_key": null,
+          "plan_key_version": 2,
+          "sampled_at": "2026-12-30T20:26:32.147191+00:00",
+          "next_refresh_at": "2026-12-31T20:26:32.147191+00:00"
         }
       }
     }
@@ -687,12 +747,12 @@
         "source_icu_sync_date": "2026-12-29T12:06:38.237+00:00"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-29T15:47:47.560887",
-        "last_attempt": "2026-12-30T09:55:58.869817",
+        "last_attempt": "2026-12-30T20:26:31.620464",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-30T10:00:58.869817"
+        "next_retry_at": "2026-12-30T20:31:31.620464"
       }
     }
   }
